@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Runner HUD</title>
+
+<link rel="stylesheet" href="styles.css">
+<link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+<div class="hud glitch">
+
+  <h1>RUNNER STATUS</h1>
+
+  <div class="stat">PLAYER: PAULA_GONZÁLEZ</div>
+  <div class="stat">CLASS: RUNNER LVL 1 1ºDAM</div>
+
+  <div class="stat">ENERGY:
+    <span id="energy" class="bar">█████</span>
+  </div>
+
+  <div class="stat">SPEED: <span id="speed" class="bar"></span></div>
+  <div class="stat">MOTIVATION: <span id="motivation" class="bar"></span></div>
+
+  <div class="stat">LUNGS: <span class="error">ERROR 404</span></div>
+  <div class="stat">MISSION: REACH THE FINISH LINE</div>
+
+  <button onclick="startRun()">▶ START RUNNING</button>
+
+</div>
+
+<audio id="beep" src="beep.mp3"></audio>
+
+<script src="script.js"></script>
+
+</body>
+</html>
